@@ -1,7 +1,6 @@
 # Báo Cáo Lab 7: Embedding & Vector Store
 
 **Họ tên:** Phạm Thị Thắm
-**Nhóm:** [Tên nhóm]
 **Ngày:** 05/06/2026
 
 ---
